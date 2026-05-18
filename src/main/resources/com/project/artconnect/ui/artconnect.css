@@ -1,0 +1,54 @@
+.root { -fx-font-family: "Segoe UI", Arial, sans-serif; -fx-background-color: #f5f5f5; }
+
+/* TabPane */
+.tab-pane .tab { -fx-padding: 8 16 8 16; -fx-background-color: #e0e0e0; }
+.tab-pane .tab:selected { -fx-background-color: #2c6fad; }
+.tab-pane .tab:selected .tab-label { -fx-text-fill: white; -fx-font-weight: bold; }
+.tab-pane .tab-header-area { -fx-background-color: #f0f0f0; }
+
+/* Cards */
+.artist-card { -fx-background-color: white; -fx-border-color: #e0e0e0; -fx-border-width: 1; -fx-border-radius: 8; -fx-background-radius: 8; -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.08), 4, 0, 0, 2); }
+.artist-card:hover { -fx-border-color: #2c6fad; -fx-effect: dropshadow(gaussian, rgba(44,111,173,0.2), 8, 0, 0, 3); }
+.artwork-card { -fx-background-color: white; -fx-border-color: #e0e0e0; -fx-border-width: 1; -fx-border-radius: 8; -fx-background-radius: 8; }
+.workshop-card { -fx-background-color: white; -fx-border-color: #e0e0e0; -fx-border-width: 1; -fx-border-radius: 8; -fx-background-radius: 8; }
+.stat-card { -fx-background-color: white; -fx-border-color: #e0e0e0; -fx-border-width: 1; -fx-border-radius: 8; -fx-background-radius: 8; }
+
+/* Avatar */
+.avatar-label { -fx-font-weight: bold; -fx-font-size: 16; -fx-alignment: center; -fx-background-radius: 50%; }
+
+/* Badges */
+.badge { -fx-padding: 2 8 2 8; -fx-background-radius: 99; -fx-font-size: 11; -fx-font-weight: bold; }
+.badge-blue { -fx-background-color: #E6F1FB; -fx-text-fill: #0C447C; }
+.badge-green { -fx-background-color: #EAF3DE; -fx-text-fill: #27500A; }
+.badge-red { -fx-background-color: #FCEBEB; -fx-text-fill: #791F1F; }
+.badge-amber { -fx-background-color: #FAEEDA; -fx-text-fill: #633806; }
+.badge-purple { -fx-background-color: #EEEDFE; -fx-text-fill: #3C3489; }
+.badge-gray { -fx-background-color: #F1EFE8; -fx-text-fill: #444441; }
+
+/* Toolbar */
+.toolbar { -fx-background-color: white; -fx-border-color: #e0e0e0; -fx-border-width: 0 0 1 0; -fx-padding: 10; }
+.search-field { -fx-background-radius: 6; -fx-border-radius: 6; -fx-border-color: #d0d0d0; -fx-padding: 6 10 6 10; }
+.filter-combo { -fx-background-radius: 6; }
+.btn-primary { -fx-background-color: #2c6fad; -fx-text-fill: white; -fx-background-radius: 6; -fx-cursor: hand; -fx-padding: 6 14 6 14; }
+.btn-primary:hover { -fx-background-color: #1a5c9a; }
+
+/* Table */
+.table-view { -fx-background-color: white; -fx-border-color: #e0e0e0; }
+.table-view .column-header { -fx-background-color: #f8f8f8; -fx-font-weight: bold; -fx-font-size: 12; -fx-text-fill: #666; }
+.table-row-cell:odd { -fx-background-color: #fafafa; }
+.table-row-cell:hover { -fx-background-color: #EEF4FF; }
+
+/* Progress */
+.progress-bar .track { -fx-background-color: #e0e0e0; -fx-background-radius: 3; }
+.progress-bar .bar { -fx-background-color: #2c6fad; -fx-background-radius: 3; -fx-background-insets: 0; }
+
+/* Titles */
+.page-title { -fx-font-size: 20; -fx-font-weight: bold; -fx-text-fill: #1a3c5e; }
+.card-title { -fx-font-size: 14; -fx-font-weight: bold; -fx-text-fill: #1a3c5e; }
+.card-sub { -fx-font-size: 12; -fx-text-fill: #888; }
+.stat-value { -fx-font-size: 24; -fx-font-weight: bold; -fx-text-fill: #1a3c5e; }
+.stat-label { -fx-font-size: 12; -fx-text-fill: #888; }
+
+/* Status bar */
+.status-bar { -fx-background-color: #2c6fad; -fx-padding: 4 10 4 10; }
+.status-bar .label { -fx-text-fill: white; -fx-font-size: 11; }
